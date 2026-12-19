@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API_URL = "https://contactsmanager-backend-ct70.onrender.com";
+const API_URL = "https://contactsmanager-backend-ct70.onrender.com/contacts";
 
 function App() {
   const [contacts, setContacts] = useState([]);
